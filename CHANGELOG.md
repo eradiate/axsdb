@@ -2,6 +2,10 @@
 
 ---
 
+## AxsDB 0.2.2 (upcoming)
+
+* Fixed a crash of `CKDAbsorptionDatabase._make_index()` when reading a file.
+
 ## AxsDB 0.2.1 (2026-11-22)
 
 * `AbsorptionDatabaseFactory.register()` accepts a callable for `kwargs`,
