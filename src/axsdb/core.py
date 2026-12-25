@@ -1207,7 +1207,7 @@ class CKDAbsorptionDatabase(AbsorptionDatabase):
         for filename in filenames:
             filename = Path(filename)
             with xr.open_dataset(filename) as ds:
-                w_u = ureg.Quantiy(1.0, ds["w"].units)
+                w_u = ureg.Quantity(1.0, ds["w"].units)
 
                 if w_u.check("[length]^-1"):  # wavenumber mode
                     wn_min = float(ds["wbounds"].sel(wbv="lower").min()) * w_u
